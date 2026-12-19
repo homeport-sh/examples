@@ -1,0 +1,5 @@
+# What the dashboard's New app shows for this template. homeport builds this
+# folder once, for the template; each app made from it runs that release.
+template:
+  title: Bun API
+  description: An HTTP API on Bun, compiled to a single binary.

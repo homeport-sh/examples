@@ -1,8 +1,14 @@
 # homeport examples
 
 Starters for [homeport](https://homeport.sh): each folder deploys as it is,
-with no configuration. In New app, choose **Deploy an example**, or clone this
-repository and pick a folder.
+with no configuration. In New app, choose **Start from a template** and pick
+one (live in under a minute, nothing to build), or clone this repository and
+pick a folder.
+
+`go-api/`, `bun-api/`, `static-site/` and `laravel-app/` are homeport's
+templates: their `homeport.yaml` holds only the `template:` block the New app
+page shows. homeport builds each once, for the template, and every app made
+from it runs that release.
 
 | Folder | What it is |
 |---|---|
